@@ -1,0 +1,56 @@
+# Claude Flow / Swarm - runtime data
+.claude-flow/
+.swarm/
+
+# Databases (vector store, memory)
+*.db
+*.db-shm
+*.db-wal
+ruvector.db
+
+# Claude local memory (keep settings and skills)
+.claude/memory.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Temp
+tmp/
+temp/
